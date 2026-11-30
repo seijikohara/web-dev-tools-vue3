@@ -130,7 +130,7 @@ importers:
         version: 3.5.46(typescript@6.0.3)
       vue-codemirror6:
         specifier: ^1.5.1
-        version: 1.8.0(@codemirror/autocomplete@6.20.4)(@codemirror/commands@6.11.2)(@codemirror/language@6.13.1)(@codemirror/lint@6.9.8)(@codemirror/search@6.7.3)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)(codemirror@6.0.2)(style-mod@4.1.5)(vue@3.5.46(typescript@6.0.3))
+        version: 1.8.2(@codemirror/autocomplete@6.20.4)(@codemirror/commands@6.11.2)(@codemirror/language@6.13.1)(@codemirror/lint@6.9.8)(@codemirror/search@6.7.3)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)(codemirror@6.0.2)(style-mod@4.1.5)(vue@3.5.46(typescript@6.0.3))
       vue-gtag:
         specifier: ^3.7.0
         version: 3.7.1(vue-router@5.5.1(@vue/compiler-sfc@3.5.46)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.46(typescript@6.0.3)))(rolldown@1.3.4)(vite@8.4.0(@types/node@26.6.11)(sass@1.108.2)(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3)))(vue@3.5.46(typescript@6.0.3))
@@ -1967,8 +1967,8 @@ packages:
   vscode-uri@3.2.0:
     resolution: {integrity: sha512-m2gXo3bn0G1kT9InzMf07fTbqMbGtyckj3bH5ktLO+1Ssv+yiATZ4dhwaQv9UZWxJh6E9IFGnQyjgWVDWVBDrg==}
 
-  vue-codemirror6@1.8.0:
-    resolution: {integrity: sha512-djqMU0zeuVfwlG6VaDiArgKBOghj3OprDXpgM77+o0igvcZ1DCEG3cHz3TqAFFhPW9Yw7t+uLhd6Q4WbeD99VQ==}
+  vue-codemirror6@1.8.2:
+    resolution: {integrity: sha512-BbP9NbJvo0THeTMyfxuuCJhMTE+MA/1efBevlnVCG1epwg2aufR0wyDNE14vq1mAWm9iXhgyQdPdjd8oHCRVfQ==}
     peerDependencies:
       '@codemirror/autocomplete': ^6.0.0
       '@codemirror/commands': ^6.0.0
@@ -1979,18 +1979,7 @@ packages:
       '@codemirror/view': ^6.0.0
       codemirror: ^6.0.0
       style-mod: ^4.0.0
-      vue: ^2.7.14 || ^3.3.4
-
-  vue-demi@0.14.10:
-    resolution: {integrity: sha512-nMZBOwuzabUO0nLgIcc6rycZEebF6eeUfaiQx9+WSk8e29IbLvPU9feI6tqW4kTo3hvoYAJkMh8n8D0fuISphg==}
-    engines: {node: '>=12'}
-    hasBin: true
-    peerDependencies:
-      '@vue/composition-api': ^1.0.0-rc.1
-      vue: ^3.0.0-0 || ^2.6.0
-    peerDependenciesMeta:
-      '@vue/composition-api':
-        optional: true
+      vue: ^3.3.4
 
   vue-gtag@3.7.1:
     resolution: {integrity: sha512-V4S+ks1p/VdfTrxZrgrAjwdcBp3rGjuR4Ts/9KmNOeGlcATOsLZRjIxkrIDWW6oHy7HM4zcviYDEb2QOR9+AKQ==}
@@ -3680,7 +3669,7 @@ snapshots:
 
   vscode-uri@3.2.0: {}
 
-  vue-codemirror6@1.8.0(@codemirror/autocomplete@6.20.4)(@codemirror/commands@6.11.2)(@codemirror/language@6.13.1)(@codemirror/lint@6.9.8)(@codemirror/search@6.7.3)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)(codemirror@6.0.2)(style-mod@4.1.5)(vue@3.5.46(typescript@6.0.3)):
+  vue-codemirror6@1.8.2(@codemirror/autocomplete@6.20.4)(@codemirror/commands@6.11.2)(@codemirror/language@6.13.1)(@codemirror/lint@6.9.8)(@codemirror/search@6.7.3)(@codemirror/state@6.7.6)(@codemirror/view@6.44.2)(codemirror@6.0.2)(style-mod@4.1.5)(vue@3.5.46(typescript@6.0.3)):
     dependencies:
       '@codemirror/autocomplete': 6.20.4
       '@codemirror/commands': 6.11.2
@@ -3691,13 +3680,6 @@ snapshots:
       '@codemirror/view': 6.44.2
       codemirror: 6.0.2
       style-mod: 4.1.5
-      vue: 3.5.46(typescript@6.0.3)
-      vue-demi: 0.14.10(vue@3.5.46(typescript@6.0.3))
-    transitivePeerDependencies:
-      - '@vue/composition-api'
-
-  vue-demi@0.14.10(vue@3.5.46(typescript@6.0.3)):
-    dependencies:
       vue: 3.5.46(typescript@6.0.3)
 
   vue-gtag@3.7.1(vue-router@5.5.1(@vue/compiler-sfc@3.5.46)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.46(typescript@6.0.3)))(rolldown@1.3.4)(vite@8.4.0(@types/node@26.6.11)(sass@1.108.2)(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3)))(vue@3.5.46(typescript@6.0.3)):
