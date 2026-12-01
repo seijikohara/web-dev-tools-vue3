@@ -112,7 +112,7 @@ importers:
         version: 8.0.2
       primevue:
         specifier: ^5.0.0
-        version: 5.0.5(vue@3.5.46(typescript@6.0.3))
+        version: 5.0.6(vue@3.5.46(typescript@6.0.3))
       qrcode:
         specifier: ^1.5.4
         version: 1.5.4
@@ -775,13 +775,15 @@ packages:
     resolution: {integrity: sha512-UyFtnzxHfG7UqbOqUsjMXpe96h36eDre9Iw+zkZuJHsplHdoXNWgovDkoGZNxw4V5ZUHP1Y3pIu0kJw0OhmT0g==}
     engines: {node: '>=12.11.0'}
 
-  '@primevue/core@5.0.5':
-    resolution: {integrity: sha512-zYHdENpY/5uEEkKiGs8iCgnIRJLI0cjwxwrm1Wp+/KunGAorRnp4RBwyQI07idqQe/W1JiGbmnG3UsCNmsJ1cg==}
+  '@primevue/core@5.0.6':
+    resolution: {integrity: sha512-Q1OAyANlbd3/CVufEsrAySUa6DrD5xELkc/eqdQP0i+HmSngmW7Tx0qjtbQ23dGJLRf3VVbso3Dm5/P60b8koQ==}
     peerDependencies:
       vue: ^3.5.0
 
-  '@primevue/icons@5.0.5':
-    resolution: {integrity: sha512-gL94WMebzaQYlLLAePTXKrVClAC8gyL88IM7M+8Tpim0jsM9ec2QRGgAEgvCRASphk9QkESXke86qrzVXH7/+g==}
+  '@primevue/icons@5.0.6':
+    resolution: {integrity: sha512-wZ+dDLGcwdVQtEQrRUaAnXzbgl8tcIhR4afGrHU6VipZSNbTtZ91PySnWEzgDsyaet5mY2oUoq1djh0k4Afr/w==}
+    peerDependencies:
+      vue: ^3.5.0
 
   '@rolldown/binding-android-arm-eabi@1.3.4':
     resolution: {integrity: sha512-xCW8CkL/ualx/SbYqeG9iK87lJCZGDQ0soE+kaORJ0Bd+pHALyE4qK7BStmEAyYWLEzZ3/biSIpA6/7GDFvzIg==}
@@ -1698,8 +1700,10 @@ packages:
   primeicons@8.0.2:
     resolution: {integrity: sha512-o3UQey3nXMEQRAudVYZZWswz6mmnWpPnksYb7wIu4rEEVfdS3pLnxnmSJx5gKBRMer1MxnhJZG5QRDxVVJFNkA==}
 
-  primevue@5.0.5:
-    resolution: {integrity: sha512-OtWnnk6oREilTVJjaiHtFiqjL+VBn4kWem1CEr3uRhLv8bnTo4F8eMX2jScVHZxcdBPy8ZkEH76QB3rvd/cRSg==}
+  primevue@5.0.6:
+    resolution: {integrity: sha512-mgbHF2Ca/N5pDyX53W4HUqbLv2EpCBWu9/cMhIdujiCpROHaFwWHx5yojqxtXRGQXbyii6HBXwhCXKlW/QRWnA==}
+    peerDependencies:
+      vue: ^3.5.0
 
   proxy-from-env@2.1.0:
     resolution: {integrity: sha512-cJ+oHTW1VAEa8cJslgmUZrc+sjRKgAKl3Zyse6+PV38hZe/V6Z14TbCuXcan9F9ghlz4QrFr2c92TNF82UkYHA==}
@@ -2599,19 +2603,18 @@ snapshots:
 
   '@primeuix/utils@0.8.3': {}
 
-  '@primevue/core@5.0.5(vue@3.5.46(typescript@6.0.3))':
+  '@primevue/core@5.0.6(vue@3.5.46(typescript@6.0.3))':
     dependencies:
       '@primeui/license-manager': 1.1.0
       '@primeuix/styled': 1.2.0
       '@primeuix/utils': 0.8.3
       vue: 3.5.46(typescript@6.0.3)
 
-  '@primevue/icons@5.0.5(vue@3.5.46(typescript@6.0.3))':
+  '@primevue/icons@5.0.6(vue@3.5.46(typescript@6.0.3))':
     dependencies:
       '@primeuix/utils': 0.8.3
-      '@primevue/core': 5.0.5(vue@3.5.46(typescript@6.0.3))
-    transitivePeerDependencies:
-      - vue
+      '@primevue/core': 5.0.6(vue@3.5.46(typescript@6.0.3))
+      vue: 3.5.46(typescript@6.0.3)
 
   '@rolldown/binding-android-arm-eabi@1.3.4':
     optional: true
@@ -3475,7 +3478,7 @@ snapshots:
 
   primeicons@8.0.2: {}
 
-  primevue@5.0.5(vue@3.5.46(typescript@6.0.3)):
+  primevue@5.0.6(vue@3.5.46(typescript@6.0.3)):
     dependencies:
       '@primeicons/vue': 8.0.2(vue@3.5.46(typescript@6.0.3))
       '@primeui/license-manager': 1.1.0
@@ -3483,10 +3486,9 @@ snapshots:
       '@primeuix/styled': 1.2.0
       '@primeuix/styles': 3.1.1
       '@primeuix/utils': 0.8.3
-      '@primevue/core': 5.0.5(vue@3.5.46(typescript@6.0.3))
-      '@primevue/icons': 5.0.5(vue@3.5.46(typescript@6.0.3))
-    transitivePeerDependencies:
-      - vue
+      '@primevue/core': 5.0.6(vue@3.5.46(typescript@6.0.3))
+      '@primevue/icons': 5.0.6(vue@3.5.46(typescript@6.0.3))
+      vue: 3.5.46(typescript@6.0.3)
 
   proxy-from-env@2.1.0: {}
 
