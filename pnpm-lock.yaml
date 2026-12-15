@@ -109,7 +109,7 @@ importers:
         version: 4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3))
       primeicons:
         specifier: ^8.0.0
-        version: 8.0.2
+        version: 8.1.0
       primevue:
         specifier: ^5.0.0
         version: 5.0.6(vue@3.5.47(typescript@6.0.3))
@@ -1720,8 +1720,8 @@ packages:
     resolution: {integrity: sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==}
     engines: {node: ^10 || ^12 || >=14}
 
-  primeicons@8.0.2:
-    resolution: {integrity: sha512-o3UQey3nXMEQRAudVYZZWswz6mmnWpPnksYb7wIu4rEEVfdS3pLnxnmSJx5gKBRMer1MxnhJZG5QRDxVVJFNkA==}
+  primeicons@8.1.0:
+    resolution: {integrity: sha512-IzkmsF957XVhx8wWabeCJ8fzzKQY+zLNrkOo7ta8fr03lC+E6A1EpcRpkP3Q0T/HLhaK9SR+Z4IMybZOT+19EA==}
 
   primevue@5.0.6:
     resolution: {integrity: sha512-mgbHF2Ca/N5pDyX53W4HUqbLv2EpCBWu9/cMhIdujiCpROHaFwWHx5yojqxtXRGQXbyii6HBXwhCXKlW/QRWnA==}
@@ -3538,7 +3538,7 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.3.0
 
-  primeicons@8.0.2: {}
+  primeicons@8.1.0: {}
 
   primevue@5.0.6(vue@3.5.47(typescript@6.0.3)):
     dependencies:
